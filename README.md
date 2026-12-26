@@ -110,7 +110,7 @@ A summary is printed at the end: how often the lane was accepted, why it was rej
 | [`lane_warning.cpp`](lane_warning.cpp) | Decides between normal, caution, alarm and lane change |
 | [`main.cpp`](main.cpp) | Demo program: reads video, draws the result, saves video and log |
 | [`demo.mp4`](demo.mp4) | One-minute demo |
-| [`demo_mac/`](demo_mac) | Full results for all five clips |
+| [`demo_mac/`](demo_mac) | Full results for all five clips. Licence plates are blurred in every video |
 | [`lane_detection_report.pdf`](lane_detection_report.pdf) | Full report (16 pages, in Korean) |
 | [`tools/`](tools) | Batch analysis tool. Build it separately and change its folder paths first |
 
